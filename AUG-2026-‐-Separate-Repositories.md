@@ -13,7 +13,7 @@
 * **Why it needs a separate repo:** Privacy-centric data processing, Zero-Knowledge (ZK) proof generation, and ETL (Extract, Transform, Load) pipelines require strict security isolation. Keeping this repository separate ensures that enterprise data access keys and raw data transformation logic are walled off from standard web application code.
 * **Key components:** Data aggregation pipelines, anonymization routines, ZK-proof generation, and enterprise client API gateways.
 
-# ** 4. Mini-Games / Micro-Frontends (Optional)**
+# **4. Mini-Games / Micro-Frontends (Optional)**
 
 * **Why it needs a separate repo:** If your mini-games expand into independent web canvas engines (Phaser, Three.js, Unity WebGL builds), hosting them in dedicated repos allows you to package them as isolated, pluggable web components or micro-frontends without clogging the main frontend bundle.
 
