@@ -1,4 +1,4 @@
-## Phase 1: Core Monorepo Only (OffShotRepo1) — START HERE
+## Phase 1: Core Monorepo Only
 
 * **Active Slices:** Slice 1 (Auth), Slice 2 (Issues), Slice 3 (Chat), Slice 4 (Off-Chain XP)
 
