@@ -12,6 +12,6 @@
 
 **Mini Games** | Play mini-games for XP.
 
-**Marketplace / NFT Auctions + Trades** | Trade in XP for real cryptocurrency, Buy/Bid/Trade on NFTs from artists, or purchase platform "boosts" for an upgraded experience.
+**Marketplace / NFT Auctions + Trades** | Trade in XP for real cryptocurrency, Buy/Bid/Trade on NFTs from artists, or purchase platform "boosts" for an upgraded experience. (Think Chuck E. Cheese Prize Wall / Dave & Buster's Winner's Circle)
 
 **User Profile** | Personalizable all-encompassing view of personal user stats and public profile. View community engagement and rankings across the platform i.e user platform authority.
