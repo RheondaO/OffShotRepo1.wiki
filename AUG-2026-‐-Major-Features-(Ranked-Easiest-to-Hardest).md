@@ -32,7 +32,7 @@
 
 ---
 
-## 5. Live World Stats with Geolocation data
+## 5. Live World Stats with Geolocation Data
 
 * **Tech Stack:** Background cron aggregation workers, global caching layer, streaming socket channels.
 * **Complexity: High**
