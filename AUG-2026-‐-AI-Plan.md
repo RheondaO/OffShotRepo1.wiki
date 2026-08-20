@@ -4,3 +4,6 @@ Identified Use Cases:
 
 - Moderating the Tweens
 - Capacity Management
+- Nemesis Matchmaking (Debates)
+- Team Creation for Issue/Chat Tournaments
+- Suggestors
