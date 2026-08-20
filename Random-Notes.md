@@ -1,1 +1,0 @@
-= Czars and Up can approve "craftsmanship" on issues being resolved and provide validation.
