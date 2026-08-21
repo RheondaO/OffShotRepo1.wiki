@@ -24,3 +24,4 @@
 
 * Brand Org Communities create their own rules in their domain (i.e. WNBA) 
    * Community Service (Issue Resolution + Issue Sponsorship), Custom badges for community members, Online Timed Tournament Events (i.e. Las Vegas Aces versus LA Sparks resolving an issue)
+   * Their own rules would include 1200 XP for a championship team, and 100 X 
