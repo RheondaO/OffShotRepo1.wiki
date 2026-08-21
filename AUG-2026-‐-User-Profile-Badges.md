@@ -1,9 +1,12 @@
+## Engagement Badges
+
 1. Rankings (Commoner - SuperCzar)
 2. Moderator
 3. Engagement (includes rare drops and event participation badges)
 4. Community Council (assumes Self-Governance) amongst 3rd-Party communities (i.e. a Protegé to a SuperCzar) 
 
-Councils, Moderators, and Czars+ are roles that require community 'approval' ie this unique community chooses their representatives.
+* Councils, Moderators, and Czars+ are roles that require community 'approval' ie this unique community chooses their representatives.
+* A user can only hold any one title in multiple communities. 
 
 ## Czars
 * Czar and Up can approve "craftsmanship" on issues being resolved and provide validation.
