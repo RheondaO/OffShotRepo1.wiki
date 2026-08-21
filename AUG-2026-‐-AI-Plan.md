@@ -7,3 +7,4 @@ Identified Use Cases:
 - Nemesis Matchmaking (Debates)
 - Team Creation for Issue/Chat Tournaments
 - Suggestors
+- In Chat Debate Tools for Debaters 
