@@ -14,3 +14,13 @@
 * Councils, Moderators, and Czars+ are roles that require community 'approval' ie this unique community chooses their representatives.
 * A user can only hold any one title, in multiple communities.
 * In a Chat Debate, the community council members establish their own community chat-debate rules (i.e. voting/conversation is used to initiate changes and so on)
+
+## Communities
+* Can be created by a singular user or a company
+
+## Company (Brand) Org Profiles
+* Company/Brand Profiles act like User Profiles including Leaderboard Ranking
+   * (i.e. 1. Las Vegas Aces 2. LA Sparks)
+
+* Brand Org Communities create their own rules in their domain (i.e. WNBA) 
+   * Community Service (Issue Resolution + Issue Sponsorship), Custom badges for community members, Online Timed Tournament Events (i.e. Las Vegas Aces versus LA Sparks resolving an issue)
