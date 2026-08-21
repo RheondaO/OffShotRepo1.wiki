@@ -13,3 +13,4 @@
 ## Game Rules (Engagement Badges)
 * Councils, Moderators, and Czars+ are roles that require community 'approval' ie this unique community chooses their representatives.
 * A user can only hold any one title, in multiple communities.
+* In a Chat Debate, the community council members establish their own community chat-debate rules (voting is used to initiate changes and so on)
