@@ -10,7 +10,7 @@
 * Czars+ have to meet a set of criteria that includes a combination of votes, engagement, and relevant authority.
 * Czars+ can be ranked in their own authority-domains (i.e. 1. Home Depot vs 2. Lowe's)
 
-## Game Rules (Engagement Badges)
+## Game Rules
 * Councils, Moderators, and Czars+ are roles that require community 'approval' ie this unique community chooses their representatives.
 * A user can only hold any one title, in multiple communities.
 * In a Chat Debate, the community council members establish their own community chat-debate rules (i.e. voting/conversation is used to initiate changes and so on)
