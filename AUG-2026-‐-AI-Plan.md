@@ -8,4 +8,4 @@ Identified Use Cases:
 - Team Creation for Issue/Chat Tournaments
 - Suggestors
 - In Chat Debate Tools for Debaters 
-- Issues Category Suggestions
+- Issues Category Suggestions, and corrections
